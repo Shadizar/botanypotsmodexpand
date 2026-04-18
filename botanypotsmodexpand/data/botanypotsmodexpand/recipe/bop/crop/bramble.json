@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "biomesoplenty:bramble"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "biomesoplenty:bramble",
+  "grow_time": 600
+}

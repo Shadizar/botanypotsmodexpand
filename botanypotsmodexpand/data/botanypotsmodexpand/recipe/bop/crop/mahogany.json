@@ -1,0 +1,19 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "biomesoplenty:mahogany_sapling"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "biomesoplenty:mahogany_sapling",
+  "grow_time": 800,
+  "drops": [
+    {
+      "type": "botanypots:loot_table",
+      "table_id": "botanypotsmodexpand:tree_drops/bop/mahogany"
+    }
+  ]
+}

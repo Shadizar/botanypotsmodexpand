@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecolonies:tomato"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecolonies:tomato",
+  "grow_time": 500
+}
