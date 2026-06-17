@@ -1,0 +1,16 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecolonies:rice"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecolonies:rice",
+  "grow_time": 500,
+  "soil": {
+    "tag": "botanypots:soil/water"
+  }
+}

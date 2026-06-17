@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "biomesoplenty:white_lavender"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "biomesoplenty:white_lavender",
+  "grow_time": 700
+}

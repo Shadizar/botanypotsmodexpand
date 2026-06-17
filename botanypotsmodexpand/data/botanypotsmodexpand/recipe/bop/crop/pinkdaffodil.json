@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "biomesoplenty:pink_daffodil"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "biomesoplenty:pink_daffodil",
+  "grow_time": 700
+}

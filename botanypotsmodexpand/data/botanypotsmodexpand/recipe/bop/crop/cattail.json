@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "biomesoplenty:cattail"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "biomesoplenty:cattail",
+  "grow_time": 900
+}

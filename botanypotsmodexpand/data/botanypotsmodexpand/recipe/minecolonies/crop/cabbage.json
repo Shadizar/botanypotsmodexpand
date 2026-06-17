@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecolonies:cabbage"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecolonies:cabbage",
+  "grow_time": 500
+}

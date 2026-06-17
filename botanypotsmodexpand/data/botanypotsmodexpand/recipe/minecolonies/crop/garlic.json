@@ -1,0 +1,13 @@
+{
+  "bookshelf:load_conditions": [
+    {
+      "type": "bookshelf:block_exists",
+      "values": [
+        "minecolonies:garlic"
+      ]
+    }
+  ],
+  "type": "botanypots:block_derived_crop",
+  "block": "minecolonies:garlic",
+  "grow_time": 500
+}
